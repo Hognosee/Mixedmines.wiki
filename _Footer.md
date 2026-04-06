@@ -2,7 +2,7 @@
 
 ## 🔗 Navegação
 
-← [[Home]] | [[Installation]] | [[Commands]] | [[Configuration]] | [[Mines]] | [[Bonuses]] | [[Top-System]] | [[Placeholders]] | [[Troubleshooting]]
+← [[Home]] | [[Installation]] | [[Commands]] | [[Permissions]] | [[Configuration]] | [[Mines]] | [[Bonuses]] | [[Top-System]] | [[Placeholders]] | [[Troubleshooting]]
 
 ---
 
