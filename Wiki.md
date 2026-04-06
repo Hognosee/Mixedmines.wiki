@@ -19,7 +19,7 @@ Plugin avançado de minas para servidores **Spigot 1.8.8**, focado em performanc
 
 ## 📖 Páginas
 
-* [[Installation]]
+* [[Installation.md]]
 * [[Commands]]
 * [[Configuration]]
 * [[Mines]]
